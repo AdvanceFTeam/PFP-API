@@ -2,8 +2,6 @@
 
 Free-to-use Discord and GitHub profile picture (PFP) API.
 
-- ### **Vercel has finally paused my account, so please deploy your own pfp api url for your website since [avatar-cyan.vercel.app](https://avatar-cyan.vercel.app/) wont work no more or just use the official discord or github api**
-
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/AdvanceFTeam/PFP-API)
 
 ---
@@ -12,10 +10,10 @@ Free-to-use Discord and GitHub profile picture (PFP) API.
 
 **Base URL:**  
 ```text
-https://avatar-cyan.vercel.app
+https://www.avatar-cyan.xyz/api
 ```
 
-> Test it → [GET `/api`](https://avatar-cyan.vercel.app/api)
+> Test it → [GET `/api`](https://www.avatar-cyan.xyz/api)
 
 ---
 
@@ -43,7 +41,7 @@ https://avatar-cyan.vercel.app
 
 ### Example: Discord Avatar (1024px, WebP)
 ```text
-https://avatar-cyan.vercel.app/api/pfp/773952016036790272/image?size=1024&format=webp
+https://www.avatar-cyan.xyz/api/pfp/773952016036790272/image?size=1024&format=webp
 ```
 
 ### Example Response: `/api/773952016036790272`
@@ -86,13 +84,13 @@ https://avatar-cyan.vercel.app/api/pfp/773952016036790272/image?size=1024&format
 
 **Pipe separator (recommended):**
 ```text
-https://avatar-cyan.vercel.app/api/batch?ids=773952016036790272|804955810820128798
+https://www.avatar-cyan.xyz/api/batch?ids=773952016036790272|804955810820128798
 ```
 
 **Also supports comma or semicolon:**
 ```text
-https://avatar-cyan.vercel.app/api/batch?ids=123,456,789
-https://avatar-cyan.vercel.app/api/batch?ids=123;456;789
+https://www.avatar-cyan.xyz/api/batch?ids=123,456,789
+https://www.avatar-cyan.xyz/api/batch?ids=123;456;789
 ```
 
 ### Batch Response Example
@@ -150,8 +148,8 @@ https://avatar-cyan.vercel.app/api/batch?ids=123;456;789
 
 **Auto-detect (GitHub username or Discord ID):**
 ```text
-https://avatar-cyan.vercel.app/api/avatar/YellowGregs
-https://avatar-cyan.vercel.app/api/avatar/773952016036790272
+https://www.avatar-cyan.xyz/api/avatar/YellowGregs
+https://www.avatar-cyan.xyz/api/avatar/773952016036790272
 ```
 
 **Force specific source:**
@@ -181,7 +179,7 @@ https://avatar-cyan.vercel.app/api/avatar/773952016036790272
 
 ### Example: GitHub Profile
 ```text
-https://avatar-cyan.vercel.app/api/github/YellowGregs
+https://www.avatar-cyan.xyz/api/github/YellowGregs
 ```
 
 ### Example Response
@@ -207,12 +205,12 @@ https://avatar-cyan.vercel.app/api/github/YellowGregs
 ## Status Embeds
 
 ```md
-![API Status](https://avatar-cyan.vercel.app/api/status/embed?theme=dark&label=Avatar%20cyan)
+![API Status](https://www.avatar-cyan.xyz/api/status/embed?theme=dark&label=Avatar%20cyan)
 ```
 
-![API Status](https://avatar-cyan.vercel.app/api/status/embed?theme=dark&size=md&label=Avatar-cyan&rounded=true&border=true)  
-![Backend](https://avatar-cyan.vercel.app/api/status/embed?theme=light&size=sm&label=Backend&accent=%23ff6b6b)  
-![Custom Size](https://avatar-cyan.vercel.app/api/status/embed?theme=dark&width=280&height=70&label=Custom%20Size&accent=%23a855f7)
+![API Status](https://www.avatar-cyan.xyz/api/status/embed?theme=dark&size=md&label=Avatar-cyan&rounded=true&border=true)  
+![Backend](https://www.avatar-cyan.xyz/api/status/embed?theme=light&size=sm&label=Backend&accent=%23ff6b6b)  
+![Custom Size](https://www.avatar-cyan.xyz/api/status/embed?theme=dark&width=280&height=70&label=Custom%20Size&accent=%23a855f7)
 
 ---
 
