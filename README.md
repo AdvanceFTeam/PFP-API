@@ -12,8 +12,12 @@ Free-to-use Discord and GitHub profile picture (PFP) API.
 ```text
 https://www.avatar-cyan.xyz/api
 ```
+or
+```
+https://avatar-cyan.vercel.app/api
+```
 
-> Test it → [GET `/api`](https://www.avatar-cyan.xyz/api)
+> Test it -> [GET `/api`](https://www.avatar-cyan.xyz/api)
 
 ---
 
@@ -23,9 +27,9 @@ https://www.avatar-cyan.xyz/api
 |--------|--------|-----------|
 | `/api/:userId` | `GET` | **User Info (JSON)** – avatar, badges, banner, accent color |
 | `/api/pfp/:userId/image` | `GET` | Avatar image **(512px)** – supports auto-format |
-| `/api/pfp/:userId/smallimage` | `GET` | → **128px** |
-| `/api/pfp/:userId/bigimage` | `GET` | → **1024px** |
-| `/api/pfp/:userId/superbigimage` | `GET` | → **4096px** |
+| `/api/pfp/:userId/smallimage` | `GET` | -> **128px** |
+| `/api/pfp/:userId/bigimage` | `GET` | -> **1024px** |
+| `/api/pfp/:userId/superbigimage` | `GET` | -> **4096px** |
 | `/api/pfp/:userId/:size` | `GET` | Custom size (16–4096) |
 | `/api/user/:userId/raw` | `GET` | **Full Discord user data** (avatar, banner, flags, badges, etc.) |
 | `/api/banner/:userId` | `GET` | Banner URL in **JSON** |
